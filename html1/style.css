@@ -1,0 +1,222 @@
+/* Name: Shakti Singh | Roll No: 202501100300224
+   Common CSS for Student Portfolio (B.Tech CSE AI) */
+
+/* ========== Global reset ========== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f3f6fb;      /* light background */
+    color: #1f2933;                 /* dark text */
+}
+
+/* Simple link style */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ========== Navbar (Flexbox layout) ========== */
+header {
+    background: linear-gradient(90deg, #1e3a8a, #2563eb);  /* blue gradient */
+    color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.navbar {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;                    /* Flexbox for layout */
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;                    /* Flexbox for layout */
+    gap: 1.5rem;
+}
+
+.nav-menu a {
+    color: #e5e7eb;
+    font-weight: 500;
+}
+
+.nav-menu a:hover {
+    color: #facc15;                   /* yellow hover */
+}
+
+/* ========== Main layout ========== */
+main {
+    max-width: 1000px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem 3rem;
+    min-height: 70vh;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+h1, h2, h3 {
+    margin-bottom: 1rem;
+    color: #111827;
+}
+
+p {
+    margin-bottom: 0.8rem;
+}
+
+/* ========== Footer ========== */
+footer {
+    background-color: #111827;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 1rem;
+    clear: both;
+    font-size: 0.9rem;
+}
+
+/* ========== Home page hero (Float layout) ========== */
+.hero {
+    overflow: hidden;                 /* Clear floats */
+    margin-top: 1rem;
+    padding: 1.5rem 0;
+}
+
+.hero-text {
+    float: left;                      /* Float for layout */
+    width: 60%;
+    padding-right: 1.5rem;
+}
+
+.hero-text h1 {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+    color: #1d4ed8;
+}
+
+.hero-text p {
+    font-size: 1rem;
+}
+
+.hero-image {
+    float: right;                     /* Float for layout */
+    width: 35%;
+    text-align: right;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 12px;
+    border: 3px solid #2563eb;
+}
+
+/* ========== About page ========== */
+.about-container {
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #2563eb;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+.about-text {
+    text-align: left;
+    margin: 0 auto;
+    max-width: 700px;
+    font-size: 0.98rem;
+}
+
+/* ========== Skills page – flexbox cards ========== */
+.cards {
+    display: flex;                    /* Flexbox for layout */
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.card {
+    background-color: #e0f2fe;       /* default background (light blue) */
+    border: 2px solid #2563eb;       /* default border (blue) */
+    border-radius: 10px;
+    padding: 1rem;
+    flex: 1 1 30%;
+    min-width: 230px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+}
+
+.card h3 {
+    margin-bottom: 0.6rem;
+    color: #1d4ed8;
+}
+
+.card p {
+    font-size: 0.95rem;
+}
+
+/* ========== Contact form page ========== */
+.contact-form {
+    max-width: 500px;
+    margin: 1.5rem auto;
+    padding: 1.2rem 1rem 1.5rem;
+    border-radius: 10px;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+    border: 1px solid #9ca3af;
+    font-size: 0.95rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+
+.contact-form button {
+    padding: 0.7rem 1.4rem;
+    border: none;
+    border-radius: 999px;
+    background-color: #2563eb;
+    color: #f9fafb;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.contact-form button:hover {
+    background-color: #1d4ed8;
+}
